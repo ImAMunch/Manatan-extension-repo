@@ -872,8 +872,8 @@
         "name": "AnimePahe",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animepahe",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/ImAMunch/manatan-extensions-repo@repo/apk/aniyomi-en.animepahe-v16.88.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/ImAMunch/manatan-extensions-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animepahe.png"
+          "apkUrl": "https://cdn.jsdelivr.net/gh/ImAMunch/manatan-extension-repo@repo/apk/aniyomi-en.animepahe-v16.88.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/ImAMunch/manatan-extension-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animepahe.png"
         },
         "extensionLib": "16",
         "versionCode": "88",
